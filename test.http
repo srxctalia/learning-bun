@@ -1,0 +1,19 @@
+POST http://localhost:3000/users
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name" : "Ludfi Azimada"
+}
+
+###
+
+GET http://localhost:3000/response/json
+
+
+###
+
+GET http://localhost:3000/hello?name=Ludfi Azimada
+
+###
+GET http://localhost:3000/ups
